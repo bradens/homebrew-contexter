@@ -1,6 +1,6 @@
 cask "contexter" do
   version "0.1.0"
-  sha256 "REPLACE_WITH_SHA256"
+  sha256 :no_check
 
   arch arm: "aarch64", intel: "x86_64"
 
