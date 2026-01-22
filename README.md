@@ -1,23 +1,23 @@
-# Homebrew Tap for Contexter
+# Homebrew Tap for Cue
 
-This is the official Homebrew tap for [Contexter](https://github.com/bradens/contexter), a menubar utility for fuzzy-finding files and inserting relative paths.
+This is the official Homebrew tap for [Cue](https://github.com/bradens/cue), a menubar utility for fuzzy-finding files and inserting relative paths.
 
 ## Installation
 
 ```bash
-brew tap bradens/contexter
-brew install --cask contexter
+brew tap bradens/cue
+brew install --cask cue
 ```
 
 ## Updating
 
 ```bash
-brew upgrade --cask contexter
+brew upgrade --cask cue
 ```
 
 ## Uninstalling
 
 ```bash
-brew uninstall --cask contexter
-brew untap bradens/contexter
+brew uninstall --cask cue
+brew untap bradens/cue
 ```
