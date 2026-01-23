@@ -6,18 +6,18 @@ This is the official Homebrew tap for [Cue](https://github.com/bradens/cue), a m
 
 ```bash
 brew tap bradens/cue
-brew install --cask cue
+brew install --cask bradens/cue/cue
 ```
 
 ## Updating
 
 ```bash
-brew upgrade --cask cue
+brew upgrade --cask bradens/cue/cue
 ```
 
 ## Uninstalling
 
 ```bash
-brew uninstall --cask cue
+brew uninstall --cask bradens/cue/cue
 brew untap bradens/cue
 ```
