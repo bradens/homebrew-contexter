@@ -1,13 +1,13 @@
 cask "cue" do
-  version "0.2.2"
+  version "0.2.3"
 
   arch arm: "aarch64", intel: "x86_64"
 
   on_arm do
-    sha256 "7ca7b0ad4cd86a005da254b405e089da27cfca48caee0a80786924111d49ec2b"
+    sha256 "cdf64ebc17fedb0b365146df92caebfc22db13ccf73322fe57fe6b75ac5c3f9d"
   end
   on_intel do
-    sha256 "9382862244d43606ca9a412a5050f2eb31b05b56b254553506753215f1155316"
+    sha256 "379156fa3f69b85ce1dbd7ec91479335bcb3d2d6701bf1803cf251c29a79bd94"
   end
 
   url "https://github.com/bradens/cue/releases/download/v#{version}/Cue_#{version}_#{arch}.dmg"
